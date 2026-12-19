@@ -23,6 +23,14 @@ jobs:
           git add mtr-fares.json
           if git diff --cached --quiet; then
             echo "No fare change"
+            # Weekly heartbeat commit so GitHub does not disable the schedule
+            # after 60 days without repository activity.
+            if [ "$(date -u +%u)" = "1" ]; then
+              date -u +%FT%TZ > .heartbeat
+              git add .heartbeat
+              git commit -m "Heartbeat $(date -u +%F)"
+              git push
+            fi
           else
             git commit -m "Update MTR fares $(date -u +%F)"
             git push
