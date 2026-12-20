@@ -1,1 +1,13 @@
-{"games":[{"date":"2026-12-26","teams":["OKC","MIN"]}],"source":"https://viu.tv/epg/99","updatedAt":"2026-12-20T12:15:00Z"}
+{
+ "updatedAt": "2026-12-20T22:50:31Z",
+ "source": "https://viu.tv/epg/99",
+ "games": [
+  {
+   "date": "2026-12-26",
+   "teams": [
+    "OKC",
+    "MIN"
+   ]
+  }
+ ]
+}
