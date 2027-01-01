@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:42:55Z",
+ "updatedAt": "2027-01-01T22:41:03Z",
  "source": "https://viu.tv/epg/99",
  "games": [
   {
@@ -7,6 +7,13 @@
    "teams": [
     "DAL",
     "HOU"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "teams": [
+    "MIA",
+    "PHI"
    ]
   }
  ]
